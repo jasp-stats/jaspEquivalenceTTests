@@ -46,8 +46,13 @@ EquivalenceBayesianOneSampleTTest(
   upper_min = -0.05,
   upperbound = 0.05,
   upperbound_greater = 0.05,
-  variables = list(types = list(), value = list())
+  variables = list(types = list(), value = list()),
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 Bayesian Equivalence One Sample T-Test

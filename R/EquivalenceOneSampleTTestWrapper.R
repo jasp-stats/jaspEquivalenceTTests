@@ -19,6 +19,8 @@
 
 #' Equivalence One Sample T-Test
 #'
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 EquivalenceOneSampleTTest <- function(
           data = NULL,
           version = "1",
@@ -35,9 +37,15 @@ EquivalenceOneSampleTTest <- function(
           plotWidth = 350,
           upper_min = -0.05,
           upperbound = 0.05,
-          variables = list(types = list(), value = list())) {
+          variables = list(types = list(), value = list()),
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to EquivalenceOneSampleTTest must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("EquivalenceOneSampleTTest has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 
