@@ -3142,7 +3142,7 @@
     },
     "jaspSyntax": {
       "Package": "jaspSyntax",
-      "Version": "1.4.4",
+      "Version": "1.4.8",
       "Source": "GitHub",
       "Requirements": [
         "callr",
@@ -3153,7 +3153,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "jasp-stats",
       "RemoteRepo": "jaspSyntax",
-      "RemoteSha": "dac1a4408067dfaccca9e29a90202a58406df1c1"
+      "RemoteSha": "8535c4e1e4a9632881f6b49db579c57eb7efc9dc"
     },
     "jaspTTests": {
       "Package": "jaspTTests",
