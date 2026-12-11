@@ -10,29 +10,18 @@ set.seed(1)
 results <- jaspTools::runAnalysis("EquivalenceBayesianOneSampleTTest", "test.csv", options)
 
 test_that("Descriptives table results match", {
-  table <- results[["results"]][["equivalenceBayesianDescriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(100, -0.398760810055084, -0.18874858754, 1.05841360919316, 0.105841360919316,
-                                      0.0212636349750834, "contNormal"))
+  table <- results[["results"]][["equivalenceBayesianDescriptivesTable"]]
+  jaspTools::expect_snapshot_table(table, "descriptives")
 })
 
 test_that("Equivalence Bayesian One Sample T-Test table results match", {
-  table <- results[["results"]][["equivalenceBayesianOneTTestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(2.13498419802031, 4.14303689584495e-05, "<unicode> <unicode> I vs. H<unicode>",
-                                      "Overlapping (inside vs. all)", "contNormal", 0.94658405313308,
-                                      9.34446156700733e-05, "<unicode> <unicode> I vs. H<unicode>",
-                                      "Overlapping (outside vs. all)", "contNormal", 2.25546182713914,
-                                      7.84346531429762e-05, "<unicode> <unicode> I vs. <unicode> <unicode> I",
-                                      "Non-overlapping (inside vs. outside)", "contNormal"))
+  table <- results[["results"]][["equivalenceBayesianOneTTestTable"]]
+  jaspTools::expect_snapshot_table(table, "equivalence-bayesian-one-sample-t-test")
 })
 
 test_that("Prior and Posterior Mass Table results match", {
-  table <- results[["results"]][["equivalenceMassTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.0959627975255657, 0.0449477788241001, "<unicode> <unicode> I",
-                                      "contNormal", 0.904037202474434, 0.9550522211759, "<unicode> <unicode> I",
-                                      "contNormal"))
+  table <- results[["results"]][["equivalenceMassTable"]]
+  jaspTools::expect_snapshot_table(table, "prior-and-posterior-mass")
 })
 test_that("contNormal plot matches", {
   plotName <- results[["results"]][["equivalencePriorPosteriorContainer"]][["collection"]][["equivalencePriorPosteriorContainer_contNormal"]][["data"]]
