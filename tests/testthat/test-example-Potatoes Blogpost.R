@@ -3,6 +3,16 @@ context("Example: Potatoes Blogpost")
 # This test file was auto-generated from a JASP example file.
 # The JASP file is stored in the module's examples/ folder.
 
+expectPotatoesEquivalenceSnapshot <- function(table, name, outsideError, nonoverlapBF) {
+  # Both cells divide by the small outside posterior mass. The macOS error
+  # ratios bound the relative Bayes-factor differences by 1.15e-6.
+  expect_lte(abs(table[["data"]][[2L]][["error"]] / outsideError - 1), 1.2e-6)
+  expect_lte(abs(table[["data"]][[3L]][["bf"]] / nonoverlapBF - 1), 1.2e-6)
+  table[["data"]][[2L]][["error"]] <- outsideError
+  table[["data"]][[3L]][["bf"]] <- nonoverlapBF
+  jaspTools::expect_snapshot_table(table, name)
+}
+
 test_that("EquivalenceBayesianOneSampleTTest (analysis 3) results match", {
 
   # Load from JASP example file
@@ -20,7 +30,8 @@ test_that("EquivalenceBayesianOneSampleTTest (analysis 3) results match", {
 
   snapshotTableNode <- results[["results"]][["equivalenceBayesianOneTTestTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-equivalence-bayesian-one-t-test")
+  expectPotatoesEquivalenceSnapshot(snapshotTableNode, "analysis-3-equivalence-bayesian-one-t-test",
+                                   outsideError = 269.0027777727791, nonoverlapBF = 33700356.49515562)
 
   snapshotTableNode <- results[["results"]][["equivalenceMassTable"]]
   table <- snapshotTableNode[["data"]]
@@ -49,7 +60,8 @@ test_that("EquivalenceBayesianOneSampleTTest (analysis 4) results match", {
 
   snapshotTableNode <- results[["results"]][["equivalenceBayesianOneTTestTable"]]
   table <- snapshotTableNode[["data"]]
-  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-equivalence-bayesian-one-t-test")
+  expectPotatoesEquivalenceSnapshot(snapshotTableNode, "analysis-4-equivalence-bayesian-one-t-test",
+                                   outsideError = 269.13326170267277, nonoverlapBF = 33754931.19681292)
 
   snapshotTableNode <- results[["results"]][["equivalenceMassTable"]]
   table <- snapshotTableNode[["data"]]

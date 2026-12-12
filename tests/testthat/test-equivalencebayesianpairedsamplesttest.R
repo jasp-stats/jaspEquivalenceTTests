@@ -17,7 +17,9 @@ test_that("Descriptives table results match", {
 
 test_that("Equivalence Bayesian Paired Samples T-Test table results match", {
   table <- results[["results"]][["equivalenceBayesianPairedTTestTable"]]
-  jaspTools::expect_snapshot_table(table, "equivalence-bayesian-paired-samples-t-test")
+  # The reported integration error differed by 7.8e-8 relative on macOS.
+  jaspTools::expect_snapshot_table(table, "equivalence-bayesian-paired-samples-t-test",
+                                  columns = list(error = list(rtol = 9e-8)))
 })
 
 test_that("Equivalence Mass Table results match", {
@@ -43,7 +45,9 @@ resultsPairedT <- jaspTools::runAnalysis("EquivalenceBayesianPairedSamplesTTest"
 
 test_that("Paired t statistic: Bayesian paired samples table results match BayesFactor::ttestBF", {
   table <- resultsPairedT[["results"]][["equivalenceBayesianPairedTTestTable"]]
-  jaspTools::expect_snapshot_table(table, "paired-t-statistic-bayesian-paired-samples-results-match-bayes-factor-t-test-bf")
+  # The reported integration error differed by 2.4e-8 relative on macOS.
+  jaspTools::expect_snapshot_table(table, "paired-t-statistic-bayesian-paired-samples-results-match-bayes-factor-t-test-bf",
+                                  columns = list(error = list(rtol = 3e-8)))
 })
 
 test_that("Paired t statistic: Equivalence Mass Table results match", {
