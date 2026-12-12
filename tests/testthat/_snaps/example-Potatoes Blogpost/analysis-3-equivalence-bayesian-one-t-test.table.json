@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 1.9999999406534472,
+      "error": 7.98219383262156e-06,
+      "statistic": "δ ∈ I vs. H₁",
+      "type": "Overlapping (inside vs. all)",
+      "variable": "Average Weight Minus the Bag"
+    },
+    {
+      "bf": 5.934655145090066e-08,
+      "error": 269.0027777727791,
+      "statistic": "δ ∉ I vs. H₁",
+      "type": "Overlapping (outside vs. all)",
+      "variable": "Average Weight Minus the Bag"
+    },
+    {
+      "bf": 33700356.49515562,
+      "error": 9.474313539574747e-13,
+      "statistic": "δ ∈ I vs. δ ∉ I",
+      "type": "Non-overlapping (inside vs. outside)",
+      "variable": "Average Weight Minus the Bag"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": [
+        "Average Weight Minus the Bag"
+      ],
+      "symbol": 0,
+      "text": "I ranges from 0 to ∞ on the raw scale (corresponding to [0, Inf] on the Cohen's d scale)"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": [
+        "Average Weight Minus the Bag"
+      ],
+      "symbol": 1,
+      "text": "The prior distribution on the raw scale corresponds to Cauchy(0, 1.8) on the Cohen's d scale"
+    }
+  ],
+  "name": "equivalenceBayesianOneTTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "type",
+        "title": "Type",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Model Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Bayesian One Sample T-Test"
+}

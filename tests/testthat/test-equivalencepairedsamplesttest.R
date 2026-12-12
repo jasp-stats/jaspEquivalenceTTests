@@ -13,26 +13,16 @@ test_that("contNormal - contGamma plot matches", {
 })
 
 test_that("Equivalence Bounds table results match", {
-  table <- results[["results"]][["equivalencePairedBoundsTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(0.05, -0.05, -1.42519540666454, "-", "Cohen's d", -0.90704359444212,
-                                      "contNormal", "contGamma", 0.0956629548867044, -0.0956629548867044,
-                                      -2.53938523225467, "", "Raw", -1.90403353524533, "", ""))
+  table <- results[["results"]][["equivalencePairedBoundsTable"]]
+  jaspTools::expect_snapshot_table(table, "equivalence-bounds")
 })
 
 test_that("Descriptives table results match", {
-  table <- results[["results"]][["equivalencePairedDescriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(100, "contNormal", -0.18874858754, 1.05841360919316, 0.105841360919316,
-                                      100, "contGamma", 2.03296079621, 1.53241112621044, 0.153241112621044
-                                 ))
+  table <- results[["results"]][["equivalencePairedDescriptivesTable"]]
+  jaspTools::expect_snapshot_table(table, "descriptives")
 })
 
 test_that("Equivalence Paired Samples T-Test table results match", {
-  table <- results[["results"]][["equivalencePairedTTestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list(99, 3.4809614504484e-20, "-", "T-Test", -11.6121720596087, "contNormal",
-                                      "contGamma", 99, 1.47774434503596e-21, "", "Upper bound", -12.1121720596087,
-                                      "", "", 99, 1, "", "Lower bound", -11.1121720596087, "", ""
-                                 ))
+  table <- results[["results"]][["equivalencePairedTTestTable"]]
+  jaspTools::expect_snapshot_table(table, "equivalence-paired-samples-t-test")
 })

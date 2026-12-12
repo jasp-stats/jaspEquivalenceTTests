@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 99,
+      "p": 3.4809614504484014e-20,
+      "separator": "-",
+      "statistic": "T-Test",
+      "t": -11.612172059608742,
+      "variable1": "contNormal",
+      "variable2": "contGamma"
+    },
+    {
+      "df": 99,
+      "p": 1.4777443450359633e-21,
+      "separator": "",
+      "statistic": "Upper bound",
+      "t": -12.112172059608742,
+      "variable1": "",
+      "variable2": ""
+    },
+    {
+      "df": 99,
+      "p": 1,
+      "separator": "",
+      "statistic": "Lower bound",
+      "t": -11.112172059608744,
+      "variable1": "",
+      "variable2": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalencePairedTTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": " ",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Paired Samples T-Test"
+}
