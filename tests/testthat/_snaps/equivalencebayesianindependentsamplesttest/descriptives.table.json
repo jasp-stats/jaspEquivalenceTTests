@@ -1,0 +1,82 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "N": 58,
+      "level": "0",
+      "lowerCI": -0.41088034054385886,
+      "mean": -0.12013561482758621,
+      "sd": 1.1057598284695227,
+      "se": 0.1451933786759117,
+      "upperCI": 0.1706091108886864,
+      "variable": "contNormal"
+    },
+    {
+      "N": 42,
+      "level": "1",
+      "lowerCI": -0.5934428805967629,
+      "mean": -0.28349983557142855,
+      "sd": 0.9946124072170456,
+      "se": 0.15347202634745044,
+      "upperCI": 0.026443209453905825,
+      "variable": "contNormal"
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalenceBayesianDescriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "level",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "sd",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCI",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

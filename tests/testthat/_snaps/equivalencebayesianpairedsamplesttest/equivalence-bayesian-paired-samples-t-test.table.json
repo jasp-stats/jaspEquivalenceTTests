@@ -1,0 +1,86 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 2.7704775513062976,
+      "error": 6.314539355616977e-06,
+      "separator": "-",
+      "statistic": "δ ∈ I vs. H₁",
+      "type": "Overlapping (inside vs. all)",
+      "variable1": "contNormal",
+      "variable2": "contGamma"
+    },
+    {
+      "bf": 0.004972148082314044,
+      "error": 0.0035184570616076877,
+      "separator": " ",
+      "statistic": "δ ∉ I vs. H₁",
+      "type": "Overlapping (outside vs. all)",
+      "variable1": " ",
+      "variable2": " "
+    },
+    {
+      "bf": 557.1993242037381,
+      "error": 6.279364949545502e-08,
+      "separator": " ",
+      "statistic": "δ ∈ I vs. δ ∉ I",
+      "type": "Non-overlapping (inside vs. outside)",
+      "variable1": " ",
+      "variable2": " "
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "I ranges from -1.5 to 0 on the Cohen's d scale"
+    }
+  ],
+  "name": "equivalenceBayesianPairedTTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable1",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "separator",
+        "title": " ",
+        "type": "separator"
+      },
+      {
+        "name": "variable2",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "type",
+        "title": "Type",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Model Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Bayesian Paired Samples T-Test"
+}

@@ -1,0 +1,83 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "high": 0.05,
+      "low": -0.05,
+      "lower": -1.425195406664537,
+      "separator": "-",
+      "statistic": "Cohen's d",
+      "upper": -0.9070435944421198,
+      "variable1": "contNormal",
+      "variable2": "contGamma"
+    },
+    {
+      "high": 0.09566295488670436,
+      "low": -0.09566295488670436,
+      "lower": -2.539385232254672,
+      "separator": "",
+      "statistic": "Raw",
+      "upper": -1.9040335352453275,
+      "variable1": "",
+      "variable2": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalencePairedBoundsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable1",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "separator",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "variable2",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "low",
+        "title": "Low",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "high",
+        "title": "High",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "90% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "90% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Bounds"
+}

@@ -1,0 +1,49 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "posteriorMass": 0.09596279752556569,
+      "priorMass": 0.044947778824100094,
+      "section": "δ ∈ I",
+      "variable": "contNormal"
+    },
+    {
+      "posteriorMass": 0.9040372024744343,
+      "priorMass": 0.9550522211758999,
+      "section": "δ ∉ I",
+      "variable": "contNormal"
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalenceMassTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "section",
+        "title": "Section",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorMass",
+        "title": "Prior Mass",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posteriorMass",
+        "title": "Posterior Mass",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Prior and Posterior Mass Table"
+}

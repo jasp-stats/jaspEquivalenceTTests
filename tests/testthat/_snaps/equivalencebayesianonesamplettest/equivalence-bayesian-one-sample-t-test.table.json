@@ -1,0 +1,71 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 2.134984198020312,
+      "error": 4.143036895844951e-05,
+      "statistic": "δ ∈ I vs. H₁",
+      "type": "Overlapping (inside vs. all)",
+      "variable": "contNormal"
+    },
+    {
+      "bf": 0.9465840531330801,
+      "error": 9.344461567007334e-05,
+      "statistic": "δ ∉ I vs. H₁",
+      "type": "Overlapping (outside vs. all)",
+      "variable": "contNormal"
+    },
+    {
+      "bf": 2.2554618271391424,
+      "error": 7.843465314297616e-05,
+      "statistic": "δ ∈ I vs. δ ∉ I",
+      "type": "Non-overlapping (inside vs. outside)",
+      "variable": "contNormal"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "I ranges from -0.05 to 0.05 on the Cohen's d scale"
+    }
+  ],
+  "name": "equivalenceBayesianOneTTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "type",
+        "title": "Type",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Model Comparison",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error",
+        "title": "error %",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Bayesian One Sample T-Test"
+}

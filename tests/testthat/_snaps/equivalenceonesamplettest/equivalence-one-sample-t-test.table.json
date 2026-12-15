@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 99,
+      "p": 1.0831541398115179e-23,
+      "statistic": "T-Test",
+      "t": 13.266418922690761,
+      "variable": "contGamma"
+    },
+    {
+      "df": 99,
+      "p": 1,
+      "statistic": "Upper bound",
+      "t": 12.766418922690761,
+      "variable": "contGamma"
+    },
+    {
+      "df": 99,
+      "p": 4.973925792083594e-25,
+      "statistic": "Lower bound",
+      "t": 13.766418922690761,
+      "variable": "contGamma"
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalenceOneTTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence One Sample T-Test"
+}

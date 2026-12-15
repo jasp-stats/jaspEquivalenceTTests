@@ -3,6 +3,16 @@ context("Example: Potatoes Blogpost")
 # This test file was auto-generated from a JASP example file.
 # The JASP file is stored in the module's examples/ folder.
 
+expectPotatoesEquivalenceSnapshot <- function(table, name, outsideError, nonoverlapBF) {
+  # Both cells divide by the small outside posterior mass. The macOS error
+  # ratios bound the relative Bayes-factor differences by 1.15e-6.
+  expect_lte(abs(table[["data"]][[2L]][["error"]] / outsideError - 1), 1.2e-6)
+  expect_lte(abs(table[["data"]][[3L]][["bf"]] / nonoverlapBF - 1), 1.2e-6)
+  table[["data"]][[2L]][["error"]] <- outsideError
+  table[["data"]][[3L]][["bf"]] <- nonoverlapBF
+  jaspTools::expect_snapshot_table(table, name)
+}
+
 test_that("EquivalenceBayesianOneSampleTTest (analysis 3) results match", {
 
   # Load from JASP example file
@@ -14,24 +24,18 @@ test_that("EquivalenceBayesianOneSampleTTest (analysis 3) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("EquivalenceBayesianOneSampleTTest", dataset, opts)
 
-  table <- results[["results"]][["equivalenceBayesianDescriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(20, 1020.15491059877, 1026.66666666667, 13.9135803910515, 3.11117115647994,
-     1033.17842273456, "Average Weight Minus the Bag"))
+  snapshotTableNode <- results[["results"]][["equivalenceBayesianDescriptivesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-equivalence-bayesian-descriptives")
 
-  table <- results[["results"]][["equivalenceBayesianOneTTestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.99999994065344, 7.98219330199393e-06, "<unicode> <unicode> I vs. H<unicode>",
-     "Overlapping (inside vs. all)", "Average Weight Minus the Bag", 5.93465612208633e-08,
-     269.0027156057, "<unicode> <unicode> I vs. H<unicode>", "Overlapping (outside vs. all)",
-     "Average Weight Minus the Bag", 33700350.9472144, 9.47431446947096e-13, "<unicode> <unicode> I vs. <unicode> <unicode> I",
-     "Non-overlapping (inside vs. outside)", "Average Weight Minus the Bag"))
+  snapshotTableNode <- results[["results"]][["equivalenceBayesianOneTTestTable"]]
+  table <- snapshotTableNode[["data"]]
+  expectPotatoesEquivalenceSnapshot(snapshotTableNode, "analysis-3-equivalence-bayesian-one-t-test",
+                                   outsideError = 269.0027777727791, nonoverlapBF = 33700356.49515562)
 
-  table <- results[["results"]][["equivalenceMassTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.999999970326719, 0.5, "<unicode> <unicode> I", "Average Weight Minus the Bag",
-     2.96732806104316e-08, 0.5, "<unicode> <unicode> I", "Average Weight Minus the Bag"
-    ))
+  snapshotTableNode <- results[["results"]][["equivalenceMassTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-3-equivalence-mass")
 
   plotName <- results[["results"]][["equivalencePriorPosteriorContainer"]][["collection"]][["equivalencePriorPosteriorContainer_Average Weight Minus the Bag"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -50,24 +54,18 @@ test_that("EquivalenceBayesianOneSampleTTest (analysis 4) results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("EquivalenceBayesianOneSampleTTest", dataset, opts)
 
-  table <- results[["results"]][["equivalenceBayesianDescriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(20, 1020.15491059877, 1026.66666666667, 13.9135803910515, 3.11117115647994,
-     1033.17842273456, "Average Weight Minus the Bag"))
+  snapshotTableNode <- results[["results"]][["equivalenceBayesianDescriptivesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-equivalence-bayesian-descriptives")
 
-  table <- results[["results"]][["equivalenceBayesianOneTTestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(1.99999994074939, 7.9731533922317e-06, "<unicode> <unicode> I vs. H<unicode>",
-     "Overlapping (inside vs. all)", "Average Weight Minus the Bag", 5.92506101959601e-08,
-     269.133199798446, "<unicode> <unicode> I vs. H<unicode>", "Overlapping (outside vs. all)",
-     "Average Weight Minus the Bag", 33754925.6308884, 9.44828407351434e-13, "<unicode> <unicode> I vs. <unicode> <unicode> I",
-     "Non-overlapping (inside vs. outside)", "Average Weight Minus the Bag"))
+  snapshotTableNode <- results[["results"]][["equivalenceBayesianOneTTestTable"]]
+  table <- snapshotTableNode[["data"]]
+  expectPotatoesEquivalenceSnapshot(snapshotTableNode, "analysis-4-equivalence-bayesian-one-t-test",
+                                   outsideError = 269.13326170267277, nonoverlapBF = 33754931.19681292)
 
-  table <- results[["results"]][["equivalenceMassTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(0.999999970374695, 0.5, "<unicode> <unicode> I", "Average Weight Minus the Bag",
-     2.962530509798e-08, 0.5, "<unicode> <unicode> I", "Average Weight Minus the Bag"
-    ))
+  snapshotTableNode <- results[["results"]][["equivalenceMassTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-4-equivalence-mass")
 
   plotName <- results[["results"]][["equivalencePriorPosteriorContainer"]][["collection"]][["equivalencePriorPosteriorContainer_Average Weight Minus the Bag"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]

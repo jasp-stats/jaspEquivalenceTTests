@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "high": 0.05,
+      "low": -0.05,
+      "lower": -0.1787208931677915,
+      "statistic": "Cohen's d",
+      "upper": 0.4894548329022505,
+      "variable": "contNormal"
+    },
+    {
+      "high": 0.05303386984884158,
+      "low": -0.05303386984884158,
+      "lower": -0.1934950202330118,
+      "statistic": "Raw",
+      "upper": 0.5202234617206964,
+      "variable": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalenceBoundsTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Bounds type",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "low",
+        "title": "Low",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "high",
+        "title": "High",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lower",
+        "overTitle": "90% Confidence Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upper",
+        "overTitle": "90% Confidence Interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Bounds"
+}

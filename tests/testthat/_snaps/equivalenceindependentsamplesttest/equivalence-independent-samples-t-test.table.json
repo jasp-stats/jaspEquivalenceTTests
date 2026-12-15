@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "df": 98,
+      "p": 0.4489763204666978,
+      "statistic": "T-Test",
+      "t": 0.7601727079803362,
+      "variable": "contNormal"
+    },
+    {
+      "df": 98,
+      "p": 0.6955841878844917,
+      "statistic": "Upper bound",
+      "t": 0.5133934543952748,
+      "variable": ""
+    },
+    {
+      "df": 98,
+      "p": 0.1582188358736059,
+      "statistic": "Lower bound",
+      "t": 1.0069519615653975,
+      "variable": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalenceIndTTestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "statistic",
+        "title": "Statistic",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df",
+        "title": "df",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Equivalence Independent Samples T-Test"
+}

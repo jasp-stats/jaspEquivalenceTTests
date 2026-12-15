@@ -1,0 +1,49 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "posteriorMass": 0.9999999703267243,
+      "priorMass": 0.5000000000000003,
+      "section": "δ ∈ I",
+      "variable": "Average Weight Minus the Bag"
+    },
+    {
+      "posteriorMass": 2.967327572545031e-08,
+      "priorMass": 0.49999999999999967,
+      "section": "δ ∉ I",
+      "variable": "Average Weight Minus the Bag"
+    }
+  ],
+  "footnotes": [],
+  "name": "equivalenceMassTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "variable",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "section",
+        "title": "Section",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "priorMass",
+        "title": "Prior Mass",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "posteriorMass",
+        "title": "Posterior Mass",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Prior and Posterior Mass Table"
+}
