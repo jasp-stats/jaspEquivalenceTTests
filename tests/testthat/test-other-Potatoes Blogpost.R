@@ -1,7 +1,7 @@
-context("Example: Potatoes Blogpost")
+context("Other: Potatoes Blogpost")
 
 # This test file was auto-generated from a JASP example file.
-# The JASP file is stored in the module's examples/ folder.
+# The JASP file is stored in tests/testthat/jaspfiles/other/.
 
 expectPotatoesEquivalenceSnapshot <- function(table, name, outsideError, nonoverlapBF) {
   # Both cells divide by the small outside posterior mass. The macOS error
@@ -16,7 +16,7 @@ expectPotatoesEquivalenceSnapshot <- function(table, name, outsideError, nonover
 test_that("EquivalenceBayesianOneSampleTTest (analysis 3) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Potatoes Blogpost.jasp")
+  jaspFile <- jaspTools::examplePath("Potatoes Blogpost.jasp", source = "other")
   opts <- jaspSyntax::readAnalysisOptionsFromJaspFile(jaspFile)[[3]]$options
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
@@ -46,7 +46,7 @@ test_that("EquivalenceBayesianOneSampleTTest (analysis 3) results match", {
 test_that("EquivalenceBayesianOneSampleTTest (analysis 4) results match", {
 
   # Load from JASP example file
-  jaspFile <- testthat::test_path("..", "..", "examples", "Potatoes Blogpost.jasp")
+  jaspFile <- jaspTools::examplePath("Potatoes Blogpost.jasp", source = "other")
   opts <- jaspSyntax::readAnalysisOptionsFromJaspFile(jaspFile)[[4]]$options
   dataset <- jaspTools::extractDatasetFromJASPFile(jaspFile)
 
