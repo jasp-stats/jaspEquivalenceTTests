@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspEquivalenceTTests 0.98.0.2\n"
 "POT-Creation-Date: 2026-12-26 02:50\n"
-"PO-Revision-Date: 2026-12-30 21:02+0000\n"
+"PO-Revision-Date: 2026-12-30 21:07+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -15,25 +15,29 @@ msgstr ""
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "I ranges from %1$s to %2$s"
-msgstr ""
+msgstr "I sträcker sig från %1$s till %2$s"
 
 msgid "Equivalence Prior and Posterior"
-msgstr ""
+msgstr "Prior- och posteriorfördelning vid ekvivalensprövning"
 
 msgid "Mean Difference (Raw)"
-msgstr ""
+msgstr "Medelvärdesskillnad (ursprunglig skala)"
 
 msgid "Effect size"
 msgstr "Effektstorlek"
 
 msgid "Equivalence Sequential Analysis"
-msgstr ""
+msgstr "Sekventiell analys av ekvivalens"
 
 msgid "Sequential analysis robustness check plot currently not supported for informed priors."
 msgstr ""
+"Diagram för robusthetskontroll av sekventiell analys stöds ännu inte för "
+"informativa priorfördelningar."
 
 msgid "Sequential analysis robustness check plot currently not supported for raw scale priors."
 msgstr ""
+"Diagram för robusthetskontroll av sekventiell analys stöds ännu inte för "
+"priorfördelningar på ursprunglig skala."
 
 msgid "n"
 msgstr "n"
@@ -45,28 +49,31 @@ msgid "Variables %1$s and %2$s are the same!"
 msgstr "Variablerna %1$s och %2$s är samma variabel!"
 
 msgid "I ranges from %1$s to %2$s on the Cohen's d scale"
-msgstr ""
+msgstr "I sträcker sig från %1$s till %2$s på skalan för Cohens d"
 
 msgid "I ranges from %1$s to %2$s on the raw scale (corresponding to [%3$s, %4$s] on the Cohen's d scale)"
 msgstr ""
+"I sträcker sig från %1$s till %2$s på ursprunglig skala (motsvarar [%3$s, "
+"%4$s] på skalan för Cohens d)"
 
 msgid "Cauchy(%1$s, %2$s)"
-msgstr ""
+msgstr "Cauchy(%1$s, %2$s)"
 
 msgid "Normal(%1$s, %2$s)"
-msgstr ""
+msgstr "Normal(%1$s, %2$s)"
 
 msgid "t(%1$s, %2$s, df=%3$s)"
-msgstr ""
+msgstr "t(%1$s, %2$s, df=%3$s)"
 
 msgid "The prior distribution on the raw scale corresponds to %s on the Cohen's d scale"
 msgstr ""
+"Priorfördelningen på ursprunglig skala motsvarar %s på skalan för Cohens d"
 
 msgid "Equivalence Bayesian Independent Samples T-Test"
-msgstr ""
+msgstr "Bayesiansk ekvivalensprövning med t-test för oberoende stickprov"
 
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 msgid "Model Comparison"
 msgstr "Modelljämförelse"
@@ -75,10 +82,10 @@ msgid "error %%"
 msgstr "fel %%"
 
 msgid "Overlapping (%1$s vs. %2$s)"
-msgstr ""
+msgstr "Överlappande (%1$s mot %2$s)"
 
 msgid "Non-overlapping (%1$s vs. %2$s)"
-msgstr ""
+msgstr "Icke-överlappande (%1$s mot %2$s)"
 
 msgid "Descriptives"
 msgstr "Beskrivande statistik"
@@ -99,7 +106,7 @@ msgid "SE"
 msgstr "SE"
 
 msgid "95%% Credible Interval"
-msgstr ""
+msgstr "95 %% trovärdighetsintervall"
 
 msgid "Lower"
 msgstr "Nedre"
@@ -108,25 +115,25 @@ msgid "Upper"
 msgstr "Övre"
 
 msgid "Prior and Posterior Mass Table"
-msgstr ""
+msgstr "Tabell över prior- och posteriormassa"
 
 msgid "Section"
-msgstr ""
+msgstr "Område"
 
 msgid "Prior Mass"
-msgstr ""
+msgstr "Priormassa"
 
 msgid "Posterior Mass"
-msgstr ""
+msgstr "Posteriormassa"
 
 msgid "Equivalence Bayesian One Sample T-Test"
-msgstr ""
+msgstr "Bayesiansk ekvivalensprövning med t-test för ett stickprov"
 
 msgid "Equivalence Bayesian Paired Samples T-Test"
-msgstr ""
+msgstr "Bayesiansk ekvivalensprövning med t-test för parade stickprov"
 
 msgid "Equivalence Mass Table"
-msgstr ""
+msgstr "Sannolikhetsmassa för ekvivalensprövning"
 
 msgid "Equivalence Independent Samples T-Test"
 msgstr "Ekvivalensprövning med t-test för oberoende stickprov"
@@ -144,25 +151,25 @@ msgid "p"
 msgstr "p"
 
 msgid "T-Test"
-msgstr ""
+msgstr "t-test"
 
 msgid "Upper bound"
-msgstr ""
+msgstr "Övre gräns"
 
 msgid "Lower bound"
-msgstr ""
+msgstr "Nedre gräns"
 
 msgid "Equivalence Bounds"
-msgstr ""
+msgstr "Ekvivalensgränser"
 
 msgid "Bounds type"
-msgstr ""
+msgstr "Typ av gränser"
 
 msgid "Low"
-msgstr ""
+msgstr "Nedre"
 
 msgid "High"
-msgstr ""
+msgstr "Övre"
 
 msgid "%s%% Confidence Interval"
 msgstr "%s %% konfidensintervall"
@@ -171,13 +178,13 @@ msgid "Cohen's d"
 msgstr "Cohens d"
 
 msgid "Raw"
-msgstr ""
+msgstr "Ursprunglig skala"
 
 msgid "Equivalence Bounds Plots"
-msgstr ""
+msgstr "Diagram över ekvivalensgränser"
 
 msgid "Equivalence One Sample T-Test"
-msgstr ""
+msgstr "Ekvivalensprövning med t-test för ett stickprov"
 
 msgid "Equivalence Paired Samples T-Test"
-msgstr ""
+msgstr "Ekvivalensprövning med t-test för parade stickprov"
