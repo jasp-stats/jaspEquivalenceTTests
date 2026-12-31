@@ -364,13 +364,14 @@ gettextf <- function(fmt, ..., domain = NULL)  {
       dfLines <- data.frame(
         x = x_for_lines,
         y = y_for_lines,
-        g = factor(rep(c("Posterior", "Prior"), each = 1000L)) # 1000 is apparently a fixed number
+        g = factor(rep(c(gettext("Posterior"), gettext("Prior")), each = 1000L),
+                   levels = c(gettext("Posterior"), gettext("Prior"))) # 1000 is apparently a fixed number
       )
 
       dfPoints <- data.frame(
         x = x_for_point,
         y = y_for_points,
-        g = c("Posterior", "Prior")
+        g = c(gettext("Posterior"), gettext("Prior"))
       )
 
       if (!addInformation) {
@@ -391,6 +392,7 @@ gettextf <- function(fmt, ..., domain = NULL)  {
         BF           = BF,
         CRI          = CRI,
         median       = median,
+        CRItxt       = paste0(gettextf("95%% Credible Interval"), ": "),
         bfType       = "BF10",
         xName        = xAxisLabel,
         bfSubscripts = jaspGraphs::parseThis(c("BF[phantom()%in%phantom()%notin%phantom()]", "BF[phantom()%notin%phantom()%in%phantom()]")),
