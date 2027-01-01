@@ -90,7 +90,8 @@ gettextf <- function(fmt, ..., domain = NULL)  {
 
       # Make an error when BF is either 0 or inf., then no plot possible
       if (BF == 0 || BF == Inf) {
-        equivalenceTTestPriorPosterior$setError("Currently a plot with a Bayes factor of Inf or 0 is not supported")
+        equivalenceTTestPriorPosterior$setError(
+          gettext("Currently a plot with a Bayes factor of Inf or 0 is not supported"))
         return()
       }
 
@@ -806,7 +807,8 @@ gettextf <- function(fmt, ..., domain = NULL)  {
       # Make an error when BF is either 0 or inf., then no plot possible
       BF <- results$bfEquivalence / results$bfNonequivalence
       if (BF == 0 || BF == Inf) {
-        equivalenceTTestSequential$setError("Currently a plot with a Bayes factor of Inf or 0 is not supported")
+        equivalenceTTestSequential$setError(
+          gettext("Currently a plot with a Bayes factor of Inf or 0 is not supported"))
         return()
       }
 

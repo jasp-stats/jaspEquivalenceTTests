@@ -1,7 +1,7 @@
 # jaspEquivalenceTTests (development version)
 
 ## Fixed
-- Localize Bayesian equivalence plot legends and hypothesis comparison captions.
+- Localize Bayesian equivalence plot legends, hypothesis comparison captions and unsupported Bayes-factor plot errors.
 
 # jaspEquivalenceTTests Changelog
 
