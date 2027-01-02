@@ -195,7 +195,7 @@ EquivalenceBayesianPairedSamplesTTestInternal <- function(jaspResults, dataset, 
                                                        type          = gettextf("Overlapping (%1$s vs. %2$s)",
                                                                                 if (options[["bayesFactorType"]] %in% c("BF10", "LogBF10")) gettext("inside") else gettext("all"),
                                                                                 if (options[["bayesFactorType"]] %in% c("BF10", "LogBF10")) gettext("all")    else gettext("inside")),
-                                                       statistic     = "\U003B4 \U02208 I vs. H\u2081",
+                                                       statistic     = gettextf("%1$s vs. %2$s", "\U003B4 \U02208 I", "H\u2081"),
                                                        bf            = bfEquivalence,
                                                        error         = ifelse(error_in_alt == Inf, "NA", error_in_alt)))
 
@@ -211,7 +211,7 @@ EquivalenceBayesianPairedSamplesTTestInternal <- function(jaspResults, dataset, 
                                                        type          = gettextf("Overlapping (%1$s vs. %2$s)",
                                                                                 if (options[["bayesFactorType"]] %in% c("BF10", "LogBF10")) gettext("outside") else gettext("all"),
                                                                                 if (options[["bayesFactorType"]] %in% c("BF10", "LogBF10")) gettext("all")     else gettext("outside")),
-                                                       statistic     = "\U003B4 \U02209 I vs. H\u2081",
+                                                       statistic     = gettextf("%1$s vs. %2$s", "\U003B4 \U02209 I", "H\u2081"),
                                                        bf            = bfNonequivalence,
                                                        error         = ifelse(error_notin_alt == Inf, "NA", error_notin_alt)))
 
@@ -227,7 +227,7 @@ EquivalenceBayesianPairedSamplesTTestInternal <- function(jaspResults, dataset, 
                                                        type          = gettextf("Non-overlapping (%1$s vs. %2$s)",
                                                                                 if (options[["bayesFactorType"]] %in% c("BF10", "LogBF10")) gettext("inside")  else gettext("outside"),
                                                                                 if (options[["bayesFactorType"]] %in% c("BF10", "LogBF10")) gettext("outside") else gettext("inside")),
-                                                       statistic     = "\U003B4 \U02208 I vs. \U003B4 \U02209 I",
+                                                       statistic     = gettextf("%1$s vs. %2$s", "\U003B4 \U02208 I", "\U003B4 \U02209 I"),
                                                        bf            = bfNonoverlapping,
                                                        error         = ifelse(error_in_notin == Inf, "NA", error_in_notin)))
 
